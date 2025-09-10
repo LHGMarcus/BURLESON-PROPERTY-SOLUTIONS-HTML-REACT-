@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Burleson Property Solutions — General Contractor</title>
+  <meta name="description" content="Burleson Property Solutions — General Contractor portfolio and divisions: Paint, Siding/Soffit/Fascia, Roofing & Windows, New Build, Remodeling, HVAC, Electrical. View work, track ongoing jobs, request a quote." />
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root {
+      --cyan-900: #04363a;
+      --cyan-700: #0a7c86;
+      --cyan-500: #12bcd4;
+      --cyan-300: #78e6f3;
+      --ink-900: #0a0f12;
+      --ink-700: #1e2a31;
+      --ink-500: #3a4b56;
+      --paper: #f7fbfc;
+    }
+    body { background: var(--paper); color: var(--ink-900); }
+    .navbar { box-shadow: 0 6px 24px rgba(0,0,0,.06); }
+    .brand-mark { width: 44px; height: 44px; }
+    .hero {
+      background: radial-gradient(1200px 600px at 20% -10%, #e6fbff 0%, #f7fbfc 60%, #ffffff 100%);
+      border-bottom: 1px solid rgba(0,0,0,.06);
+    }
+    .hero h1 { letter-spacing: .4px; }
+    .badge-pill { border-radius: 1000px; }
+    .division-card img { object-fit: cover; height: 180px; }
+    .shadow-soft { box-shadow: 0 12px 40px rgba(3, 61, 66, .08); }
+    .progress { height: .75rem; }
+    .sticky-cta {
+      position: fixed; bottom: 18px; right: 18px; z-index: 1040;
+      box-shadow: 0 14px 44px rgba(0,0,0,.16);
+    }
+    .logo-type { font-weight: 800; letter-spacing:.4px; }
+    .section-title { color: var(--cyan-900); }
+    .form-control:focus, .form-select:focus {
+      border-color: var(--cyan-500); box-shadow: 0 0 0 .2rem rgba(18,188,212,.2);
+    }
+    .btn-cyan { background: var(--cyan-700); border-color: var(--cyan-700); }
+    .btn-cyan:hover { background: var(--cyan-900); border-color: var(--cyan-900); }
+    .text-cyan { color: var(--cyan-700); }
+    /* Simple gallery thumb styling */
+    .thumb {
+      border-radius: .6rem; overflow: hidden; background:#fff; border:1px solid rgba(0,0,0,.065);
+    }
+    .thumb img { display:block; width:100%; height:140px; object-fit:cover; }
+    .muted { color: var(--ink-500); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <!-- Inline SVG Logo (Holy Spirit Dove + Blocks + Star/Cross) -->
+        <svg class="brand-mark" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-label="Burleson Property Solutions Logo">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#12bcd4"/>
+              <stop offset="1" stop-color="#0a7c86"/>
+            </linearGradient>
+          </defs>
+          <!-- glow -->
+          <circle cx="64" cy="64" r="60" fill="url(#g)" opacity=".08"/>
+          <!-- star/cross -->
+          <g fill="none" stroke="url(#g)" stroke-linecap="round" stroke-width="6">
+            <path d="M64 10v16M64 38v8M48 34h-8M88 34h-8M54 26l-6-6M74 26l6-6"/>
+          </g>
+          <!-- dove -->
+          <path d="M24 70c18-4 26-15 30-24 9 8 20 10 32 8-3 9-10 16-22 18 10 8 20 10 30 9-8 8-18 11-30 10-13-1-25-8-40-21z"
+                fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- blocks -->
+          <g fill="none" stroke="url(#g)" stroke-width="6" stroke-linejoin="round">
+            <path d="M40 92h22v18H40z"/>
+            <path d="M64 92h22v18H64z"/>
+            <path d="M52 80h22v18H52z"/>
+          </g>
+        </svg>
+        <span class="logo-type">Burleson Property Solutions</span>
+        <span class="d-none d-md-inline text-muted ms-2">| General Contractor</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#divisions">Divisions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#jobs">Ongoing Jobs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Quote</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-cyan text-white" href="#contact"><i class="bi bi-telephone-outbound me-1"></i> Call / Request Quote</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container py-5 py-lg-6">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-info-subtle text-cyan badge-pill mb-3">Licensed • Insured • Local</span>
+          <h1 class="display-5 fw-bold">Craftsmanship with a Higher Standard</h1>
+          <p class="lead text-secondary">From fresh paint to full new builds, our crews deliver quality you can feel and timelines you can trust. Browse our divisions, see real jobs, and track active projects in one place.</p>
+          <div class="d-flex gap-3">
+            <a href="#divisions" class="btn btn-cyan text-white btn-lg"><i class="bi bi-grid-3x3-gap-fill me-2"></i>Explore Divisions</a>
+            <a href="#portfolio" class="btn btn-outline-info btn-lg"><i class="bi bi-images me-2"></i>View Our Work</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="ratio ratio-4x3 rounded-4 shadow-soft overflow-hidden">
+            <!-- Placeholder hero image block -->
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop" alt="Construction hero" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- DIVISIONS -->
+  <section id="divisions" class="py-5">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between mb-3">
+        <h2 class="section-title fw-bold">Divisions</h2>
+        <small class="text-secondary">Tap any card to see its portfolio.</small>
+      </div>
+
+      <div class="row g-4">
+        <!-- Division Card Template instances -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="card division-card shadow-soft h-100">
+            <img src="https://images.unsplash.com/photo-1507652955-f3dcef5a3be8?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Paint Division">
+            <div class="card-body">
+              <h5 class="card-title">Paint Division</h5>
+              <p class="card-text muted">Interior/Exterior, cabinet refinishing, epoxy floors, meticulous prep & protection.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal" data-division="Paint Division"><i class="bi bi-images me-1"></i>Portfolio</button>
+                <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal" data-division="Paint Division"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card division-card shadow-soft h-100">
+            <img src="https://images.unsplash.com/photo-1523419409543-a7ea0c2e3f6d?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Siding, Soffit & Fascia">
+            <div class="card-body">
+              <h5 class="card-title">Siding • Soffit • Fascia</h5>
+              <p class="card-text muted">Vinyl, fiber cement, metal; weatherproof finishes and crisp trim lines.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal" data-division="Siding • Soffit • Fascia"><i class="bi bi-images me-1"></i>Portfolio</button>
+                <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal" data-division="Siding • Soffit • Fascia"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card division-card shadow-soft h-100">
+            <img src="https://images.unsplash.com/photo-1602269731852-0e3b3d2a07bd?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Roofing & Windows">
+            <div class="card-body">
+              <h5 class="card-title">Roofing & Windows</h5>
+              <p class="card-text muted">Architectural shingles, metal roofs, energy-efficient window installs.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal" data-division="Roofing & Windows"><i class="bi bi-images me-1"></i>Portfolio</button>
+                <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal" data-division="Roofing & Windows"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card division-card shadow-soft h-100">
+            <img src="https://images.unsplash.com/photo-1494173853739-c21f58b16055?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="New Build Division">
+            <div class="card-body">
+              <h5 class="card-title">New Build Division</h5>
+              <p class="card-text muted">Custom homes, pole-barn homes, additions; from blueprint to keys.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal" data-division="New Build Division"><i class="bi bi-images me-1"></i>Portfolio</button>
+                <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal" data-division="New Build Division"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card division-card shadow-soft h-100">
+            <img src="https://images.unsplash.com/photo-1586105251261-72a756497a12?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Remodeling Division">
+            <div class="card-body">
+              <h5 class="card-title">Remodeling Division</h5>
+              <p class="card-text muted">Kitchens, baths, flooring, basements — designed for daily life.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal" data-division="Remodeling Division"><i class="bi bi-images me-1"></i>Portfolio</button>
+                <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal" data-division="Remodeling Division"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card division-card shadow-soft h-100">
+            <img src="https://images.unsplash.com/photo-1603112579719-5e3a2d6f0acf?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="HVAC Division">
+            <div class="card-body">
+              <h5 class="card-title">HVAC Division</h5>
+              <p class="card-text muted">Install, repair, and optimize comfort — smart thermostats included.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal" data-division="HVAC Division"><i class="bi bi-images me-1"></i>Portfolio</button>
+                <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal" data-division="HVAC Division"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="card division-card shadow-soft h-100">
+            <img src="https://images.unsplash.com/photo-1560179707-f14e90ef2caa?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Electrical Division">
+            <div class="card-body">
+              <h5 class="card-title">Electrical Division</h5>
+              <p class="card-text muted">Service upgrades, panel work, lighting, EV chargers — code-tight.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal" data-division="Electrical Division"><i class="bi bi-images me-1"></i>Portfolio</button>
+                <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal" data-division="Electrical Division"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- row -->
+    </div>
+  </section>
+
+  <!-- PORTFOLIO (all divisions) -->
+  <section id="portfolio" class="py-5 bg-white border-top">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between mb-3">
+        <h2 class="section-title fw-bold">Recent Work</h2>
+        <div>
+          <button class="btn btn-outline-secondary btn-sm me-2" id="resetDataBtn"><i class="bi bi-arrow-counterclockwise me-1"></i>Reset Demo Data</button>
+          <button class="btn btn-cyan btn-sm text-white" data-bs-toggle="modal" data-bs-target="#addWorkModal"><i class="bi bi-plus-circle me-1"></i>Add New Work</button>
+        </div>
+      </div>
+      <div id="portfolioGrid" class="row g-3">
+        <!-- dynamic thumbnails -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ONGOING JOBS -->
+  <section id="jobs" class="py-5">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between mb-3">
+        <h2 class="section-title fw-bold">Ongoing Jobs</h2>
+        <button class="btn btn-cyan text-white btn-sm" data-bs-toggle="modal" data-bs-target="#addJobModal"><i class="bi bi-clipboard-plus me-1"></i>Add Job</button>
+      </div>
+      <div id="jobsList" class="row g-3">
+        <!-- dynamic jobs -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5 bg-white border-top">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h2 class="section-title fw-bold mb-3">Request a Quote</h2>
+          <p class="text-secondary">Tell us a bit about your project and the division you need. We’ll reach out fast.</p>
+          <form id="leadForm" class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Name</label>
+                <input class="form-control" required placeholder="Your full name">
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone</label>
+                <input class="form-control" required placeholder="(###) ###-####">
+                <div class="invalid-feedback">Phone is required.</div>
+              </div>
+              <div class="col-md-12">
+                <label class="form-label">Email (optional)</label>
+                <input type="email" class="form-control" placeholder="you@example.com">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Division</label>
+                <select class="form-select" required>
+                  <option value="">Choose…</option>
+                  <option>Paint Division</option>
+                  <option>Siding • Soffit • Fascia</option>
+                  <option>Roofing & Windows</option>
+                  <option>New Build Division</option>
+                  <option>Remodeling Division</option>
+                  <option>HVAC Division</option>
+                  <option>Electrical Division</option>
+                </select>
+                <div class="invalid-feedback">Please select a division.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">City / Zip</label>
+                <input class="form-control" required placeholder="Springfield, 65803">
+                <div class="invalid-feedback">Please add your area.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Project Details</label>
+                <textarea class="form-control" rows="4" required placeholder="Describe your project, timing, and budget range…"></textarea>
+                <div class="invalid-feedback">Please include project details.</div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-cyan text-white btn-lg"><i class="bi bi-send me-2"></i>Send Request</button>
+                <small class="text-secondary ms-2">Submitting stores locally for demo. Replace with your form endpoint to go live.</small>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="ratio ratio-16x9 rounded-4 shadow-soft overflow-hidden">
+            <iframe
+              src="https://www.google.com/maps?q=Springfield,MO&output=embed"
+              allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="mt-3">
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-telephone text-cyan fs-4"></i>
+              <div>
+                <div class="fw-semibold">Call/Text:</div>
+                <a href="tel:+1417-000-0000" class="link-underline link-underline-opacity-0">+1 (417) 000-0000</a>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-2">
+              <i class="bi bi-envelope text-cyan fs-4"></i>
+              <div>
+                <div class="fw-semibold">Email:</div>
+                <a href="mailto:info@burlesonps.com" class="link-underline link-underline-opacity-0">info@burlesonps.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- row -->
+    </div>
+  </section>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="small text-secondary">© <span id="year"></span> Burleson Property Solutions • Licensed & Insured • Springfield, MO</div>
+      <div class="small"><span class="text-secondary me-2">Follow:</span>
+        <a href="#" class="me-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="me-2"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA -->
+  <a class="btn btn-lg btn-cyan text-white rounded-pill sticky-cta" href="#contact">
+    <i class="bi bi-telephone-outbound me-2"></i>Free Estimate
+  </a>
+
+  <!-- PORTFOLIO MODAL -->
+  <div class="modal fade" id="portfolioModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-images me-2 text-cyan"></i><span id="portfolioModalTitle">Portfolio</span></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div id="divisionGallery" class="row g-3"></div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-cyan text-white" data-bs-target="#addWorkModal" data-bs-toggle="modal">Add New Work</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD WORK MODAL -->
+  <div class="modal fade" id="addWorkModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <form id="addWorkForm" class="modal-content needs-validation" novalidate>
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-plus-circle me-2 text-cyan"></i>Add Work Item</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label class="form-label">Division</label>
+            <select class="form-select" name="division" required>
+              <option value="">Choose…</option>
+              <option>Paint Division</option>
+              <option>Siding • Soffit • Fascia</option>
+              <option>Roofing & Windows</option>
+              <option>New Build Division</option>
+              <option>Remodeling Division</option>
+              <option>HVAC Division</option>
+              <option>Electrical Division</option>
+            </select>
+            <div class="invalid-feedback">Select a division.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Title</label>
+            <input class="form-control" name="title" required placeholder="e.g., Kitchen repaint + trim">
+            <div class="invalid-feedback">Title required.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Photo URL</label>
+            <input class="form-control" name="image" required placeholder="Paste image URL (jpg/png)…">
+            <div class="invalid-feedback">Photo URL required.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Notes (optional)</label>
+            <textarea class="form-control" name="notes" rows="3" placeholder="Scope, materials, square footage…"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button class="btn btn-cyan text-white">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ADD JOB MODAL -->
+  <div class="modal fade" id="addJobModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <form id="addJobForm" class="modal-content needs-validation" novalidate>
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-clipboard-plus me-2 text-cyan"></i>Add Ongoing Job</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label class="form-label">Client / Site</label>
+            <input class="form-control" name="client" required placeholder="e.g., Miller Residence – Nixa">
+            <div class="invalid-feedback">Client/site required.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Division</label>
+            <select class="form-select" name="division" required>
+              <option value="">Choose…</option>
+              <option>Paint Division</option>
+              <option>Siding • Soffit • Fascia</option>
+              <option>Roofing & Windows</option>
+              <option>New Build Division</option>
+              <option>Remodeling Division</option>
+              <option>HVAC Division</option>
+              <option>Electrical Division</option>
+            </select>
+            <div class="invalid-feedback">Select a division.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Status</label>
+            <input class="form-control" name="status" required placeholder="e.g., Framing, Rough-in, Painting…">
+            <div class="invalid-feedback">Status required.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Progress (%)</label>
+            <input type="number" min="0" max="100" class="form-control" name="progress" required value="10">
+            <div class="invalid-feedback">0–100.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Cover Photo URL (optional)</label>
+            <input class="form-control" name="image" placeholder="https://…">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button class="btn btn-cyan text-white">Save Job</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JS: Bootstrap + App -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // ---------- UTIL ----------
+    const $ = (sel, root=document) => root.querySelector(sel);
+    const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+    const yearEl = $('#year'); yearEl.textContent = new Date().getFullYear();
+
+    // ---------- DATA ----------
+    const DIVISIONS = [
+      'Paint Division',
+      'Siding • Soffit • Fascia',
+      'Roofing & Windows',
+      'New Build Division',
+      'Remodeling Division',
+      'HVAC Division',
+      'Electrical Division'
+    ];
+
+    const DEMO_WORK = [
+      { division:'Paint Division', title:'Exterior Repaint — Classic White', image:'https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop', notes:'Full scrape & prep, premium exterior enamel.' },
+      { division:'Roofing & Windows', title:'Architectural Roof + Low-E Windows', image:'https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=1200&auto=format&fit=crop', notes:'30-yr shingles, flashed valleys, tempered glass near doors.' },
+      { division:'Remodeling Division', title:'Kitchen Refresh — Shaker + Quartz', image:'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop', notes:'Cabinets, tops, backsplash, LVP, lighting.' },
+      { division:'New Build Division', title:'Pole-Barn Home — 30×40', image:'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?q=80&w=1200&auto=format&fit=crop', notes:'Gable roof, spray foam, modern farmhouse finish.' },
+      { division:'HVAC Division', title:'Heat Pump + Smart Thermostat', image:'https://images.unsplash.com/photo-1598300183656-5a0b1f8ad4b8?q=80&w=1200&auto=format&fit=crop', notes:'SEER2 compliant system with zoning.' },
+      { division:'Electrical Division', title:'200A Service Upgrade + EV Charger', image:'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop', notes:'New panel, AFCI/GFCI per code, 50A EV circuit.' },
+      { division:'Siding • Soffit • Fascia', title:'Fiber Cement + Aluminum Fascia', image:'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1200&auto=format&fit=crop', notes:'Rain-screen, ice-metal flashings, vented soffit.' }
+    ];
+
+    const DEMO_JOBS = [
+      { client:'Miller Residence – Nixa', division:'Remodeling Division', status:'Framing complete – rough-in underway', progress:45, image:'https://images.unsplash.com/photo-1573883429742-32f66a1b1a37?q=80&w=1200&auto=format&fit=crop' },
+      { client:'Oak Park Duplex – Springfield', division:'Roofing & Windows', status:'Roof dried-in, windows arriving Friday', progress:35, image:'https://images.unsplash.com/photo-1502005229762-cf1b2da7c52f?q=80&w=1200&auto=format&fit=crop' },
+      { client:'Wilson Shop House – Battlefield', division:'New Build Division', status:'Slab poured; framing Monday', progress:20, image:'https://images.unsplash.com/photo-1501045661006-fcebe0257c3f?q=80&w=1200&auto=format&fit=crop' }
+    ];
+
+    const LS_KEYS = {
+      WORK: 'bps_work_items',
+      JOBS: 'bps_jobs',
+      LEADS: 'bps_leads'
+    };
+
+    function lsGet(key, fallback) {
+      try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
+    }
+    function lsSet(key, val) { localStorage.setItem(key, JSON.stringify(val)); }
+
+    function seedIfEmpty() {
+      if (!lsGet(LS_KEYS.WORK, null)) lsSet(LS_KEYS.WORK, DEMO_WORK);
+      if (!lsGet(LS_KEYS.JOBS, null)) lsSet(LS_KEYS.JOBS, DEMO_JOBS);
+    }
+    seedIfEmpty();
+
+    // ---------- RENDER: PORTFOLIO GRID ----------
+    function renderPortfolioGrid() {
+      const data = lsGet(LS_KEYS.WORK, []);
+      const grid = $('#portfolioGrid');
+      grid.innerHTML = data.map((w,i) => `
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="thumb shadow-soft">
+            <img src="${w.image}" alt="${w.title}">
+            <div class="p-2">
+              <div class="small fw-semibold">${w.title}</div>
+              <div class="small text-secondary">${w.division}</div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+    renderPortfolioGrid();
+
+    // ---------- RENDER: JOBS ----------
+    function renderJobs() {
+      const jobs = lsGet(LS_KEYS.JOBS, []);
+      const list = $('#jobsList');
+      list.innerHTML = jobs.map((j,idx) => `
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-soft h-100">
+            ${j.image ? `<img src="${j.image}" class="card-img-top" style="height:170px;object-fit:cover;" alt="Job cover">` : ''}
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <h6 class="mb-1">${j.client}</h6>
+                  <div class="small text-secondary">${j.division}</div>
+                </div>
+                <button class="btn btn-sm btn-outline-info" onclick="updateJob(${idx})"><i class="bi bi-pencil-square"></i></button>
+              </div>
+              <p class="small mt-2 mb-2">${j.status}</p>
+              <div class="progress">
+                <div class="progress-bar bg-info" role="progressbar" style="width:${j.progress}%">${j.progress}%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+    renderJobs();
+
+    // ---------- MODALS HOOKS ----------
+    const portfolioModal = document.getElementById('portfolioModal');
+    portfolioModal.addEventListener('show.bs.modal', ev => {
+      const btn = ev.relatedTarget;
+      const division = btn?.getAttribute('data-division') || 'All Divisions';
+      $('#portfolioModalTitle').textContent = division + ' — Portfolio';
+      const data = lsGet(LS_KEYS.WORK, []);
+      const filtered = division==='All Divisions' ? data : data.filter(w => w.division===division);
+      const gal = $('#divisionGallery');
+      gal.innerHTML = filtered.length ? filtered.map(w => `
+        <div class="col-6 col-md-4">
+          <div class="thumb">
+            <img src="${w.image}" alt="${w.title}">
+            <div class="p-2">
+              <div class="small fw-semibold">${w.title}</div>
+              <div class="small text-secondary">${w.notes || ''}</div>
+            </div>
+          </div>
+        </div>
+      `).join('') : `<div class="text-center text-secondary py-4">No items yet. Add your first project!</div>`;
+    });
+
+    const addWorkModal = document.getElementById('addWorkModal');
+    addWorkModal.addEventListener('show.bs.modal', ev => {
+      const btn = ev.relatedTarget;
+      const division = btn?.getAttribute('data-division');
+      const select = addWorkModal.querySelector('select[name="division"]');
+      if (division) select.value = division;
+    });
+
+    // ---------- FORMS ----------
+    // Bootstrap validation
+    (() => {
+      const forms = document.querySelectorAll('.needs-validation');
+      Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+          if (!form.checkValidity()) {
+            event.preventDefault(); event.stopPropagation();
+          }
+          form.classList.add('was-validated');
+        }, false);
+      });
+    })();
+
+    // Add Work
+    $('#addWorkForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = e.target;
+      if (!f.checkValidity()) return;
+      const item = {
+        division: f.division.value,
+        title: f.title.value,
+        image: f.image.value,
+        notes: f.notes.value
+      };
+      const data = lsGet(LS_KEYS.WORK, []);
+      data.unshift(item);
+      lsSet(LS_KEYS.WORK, data);
+      renderPortfolioGrid();
+      const modal = bootstrap.Modal.getInstance(addWorkModal);
+      modal.hide();
+      f.reset(); f.classList.remove('was-validated');
+    });
+
+    // Add Job
+    $('#addJobForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = e.target;
+      if (!f.checkValidity()) return;
+      const item = {
+        client: f.client.value,
+        division: f.division.value,
+        status: f.status.value,
+        progress: Math.max(0, Math.min(100, Number(f.progress.value))),
+        image: f.image.value
+      };
+      const jobs = lsGet(LS_KEYS.JOBS, []);
+      jobs.unshift(item);
+      lsSet(LS_KEYS.JOBS, jobs);
+      renderJobs();
+      const modal = bootstrap.Modal.getInstance($('#addJobModal'));
+      modal.hide();
+      f.reset(); f.classList.remove('was-validated');
+    });
+
+    // Update Job (simple prompt-based for static demo)
+    window.updateJob = function(idx){
+      const jobs = lsGet(LS_KEYS.JOBS, []);
+      const j = jobs[idx];
+      const newStatus = prompt('Update status:', j.status) ?? j.status;
+      const newProgress = Number(prompt('Progress 0–100:', j.progress));
+      if (!Number.isNaN(newProgress)) j.progress = Math.max(0, Math.min(100, newProgress));
+      j.status = newStatus;
+      jobs[idx] = j;
+      lsSet(LS_KEYS.JOBS, jobs);
+      renderJobs();
+    }
+
+    // Reset demo data
+    $('#resetDataBtn').addEventListener('click', () => {
+      if (!confirm('Reset demo portfolio & jobs to defaults?')) return;
+      lsSet(LS_KEYS.WORK, DEMO_WORK);
+      lsSet(LS_KEYS.JOBS, DEMO_JOBS);
+      renderPortfolioGrid(); renderJobs();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Contact form (demo only)
+    $('#leadForm').addEventListener('submit', (e) => {
+      if (!e.target.checkValidity()) { e.preventDefault(); e.stopPropagation(); return; }
+      e.preventDefault();
+      const payload = {};
+      $$('input, textarea, select', e.target).forEach(el => payload[el.closest('.col-') ? el.closest('.col-').querySelector('label')?.textContent || el.name : el.name] = el.value);
+      const leads = lsGet(LS_KEYS.LEADS, []);
+      leads.push({ at: new Date().toISOString(), payload });
+      lsSet(LS_KEYS.LEADS, leads);
+      alert('Thanks! Your request has been saved (demo). Replace with your backend form endpoint to go live.');
+      e.target.reset();
+      e.target.classList.remove('was-validated');
+    });
+
+  </script>
+</body>
+</html>
